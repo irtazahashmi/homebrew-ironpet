@@ -1,6 +1,6 @@
 cask "ironpet" do
-  version "0.1.13"
-  sha256 "d37d6b72c7887354e3d861c7ffd0161e352d47ca3f936c224498eb7ca9a0e050"
+  version "0.1.14"
+  sha256 "ad1e6de4d73f98626949fccf370b0673634b81e963250d038ea6c38972b50c9c"
 
   url "https://github.com/irtazahashmi/ironpet/releases/download/v#{version}/IronPet-#{version}.dmg"
   name "IronPet"
